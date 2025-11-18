@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm SammyNG-dev</h1>
 <h3 align="center">A passionate frontend developer from France</h3>
 
-- 🌱 I’m currently learning **assembly**
+- 🌱 I’m currently learning **assembly, react, javascript**
 
 - 💬 Ask me about **react, python, express,**
 
